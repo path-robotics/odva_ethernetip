@@ -79,12 +79,12 @@ Session::~Session()
 
 void Session::open(string hostname, string port, string io_port)
 {
-  CONSOLE_BRIDGE_logInform("Resolving hostname and connecting socket");
+  CONSOLE_BRIDGE_logDebug("Resolving hostname and connecting socket");
   socket_->open(hostname, port);
   io_socket_->open(hostname, io_port);
 
   // create the registration message
-  CONSOLE_BRIDGE_logInform("Creating and sending the registration message");
+  CONSOLE_BRIDGE_logDebug("Creating and sending the registration message");
   shared_ptr<RegisterSessionData> reg_data = make_shared<RegisterSessionData>();
   EncapPacket reg_msg(EIP_CMD_REGISTER_SESSION, 0, reg_data);
 
