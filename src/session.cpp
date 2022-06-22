@@ -144,7 +144,7 @@ void Session::open(string hostname, string port, string io_port)
   }
 
   session_id_ = response.getHeader().session_handle;
-  CONSOLE_BRIDGE_logInform("Successfully opened session ID %zu", session_id_);
+  CONSOLE_BRIDGE_logDebug("Successfully opened session ID %zu", session_id_);
 }
 
 void Session::close()
