@@ -1,17 +1,22 @@
 <?xml version="1.0"?>
-<package format="2">
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
   <name>odva_ethernetip</name>
   <version>0.1.4</version>
   <description>Library implementing ODVA EtherNet/IP (Industrial Protocol).</description>
 
-  <license>BSD</license>
   <maintainer email="mpurvis@clearpathrobotics.com">Mike Purvis</maintainer>
+  <license>BSD</license>
   <author email="kareem@shehata.ca">Kareem Shehata</author>
 
-  <buildtool_depend>catkin</buildtool_depend>
-
   <depend>boost</depend>
-  <depend>libconsole-bridge-dev</depend>
+  <depend>console_bridge</depend>
 
-  <test_depend>rosunit</test_depend>
+  <test_depend>ament_cmake_gtest</test_depend>
+
+  <buildtool_depend>ament_cmake_ros</buildtool_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
 </package>
