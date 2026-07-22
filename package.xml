@@ -10,7 +10,7 @@
   <author email="kareem@shehata.ca">Kareem Shehata</author>
 
   <depend>boost</depend>
-  <depend>console_bridge</depend>
+  <depend>console_bridge_vendor</depend>
 
   <test_depend>ament_cmake_gtest</test_depend>
 
